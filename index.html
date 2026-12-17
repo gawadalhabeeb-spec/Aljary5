@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="midnight">
+<head>
+<meta charset="utf-8">
+<title>الجري · Aljary</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="تطبيق الجري: خطط تدريب، تتبع GPS، كؤوس، ولوحة ترتيب أونلاين">
+<link rel="manifest" href="manifest.json" id="lnkManifest">
+<link rel="icon" href="icon-192.png" id="lnkIcon">
+<link rel="apple-touch-icon" href="icon-192.png" id="lnkApple">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الجري">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="splash" class="scr on"><img src="logo.jpg" alt="Aljary"><p id="splashTxt">اضغط للمتابعة</p></div>
+<div id="onb" class="scr"></div>
+<div id="login" class="scr"></div>
+
+<div id="app" class="scr">
+  <header id="top">
+    <div class="brand"><img src="icon-192.png" alt="" id="brandImg"><span>الجري</span></div>
+    <button class="tbtn" id="btnRace"></button>
+    <button class="tbtn ach" id="btnAch"></button>
+    <button class="tbtn ic" id="btnSet" aria-label="settings"></button>
+  </header>
+  <main id="tabs">
+    <section class="tab" id="t-home"></section>
+    <section class="tab" id="mapTab">
+      <div id="map"></div>
+      <div class="sbox"><div class="sbar"><input id="q" type="search" enterkeyhint="search"><button id="go"></button></div><div id="sres"></div></div>
+      <div class="sheet" id="sheet">
+        <div class="grab" id="grab"></div>
+        <div class="modes"><button data-m="line"></button><button data-m="foot" class="on"></button><button data-m="car"></button></div>
+        <small id="sheetCap"></small>
+        <div id="tot" class="num">0</div><span id="note"></span>
+        <div id="legs"></div>
+        <div class="mrow"><button id="undo"></button><button id="clr"></button><button id="me"></button><button id="setg" class="main"></button></div>
+      </div>
+    </section>
+    <section class="tab" id="t-coach"></section>
+    <section class="tab" id="t-rank"></section>
+    <section class="tab" id="t-prog"></section>
+  </main>
+  <nav id="bar"></nav>
+</div>
+
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<div id="toast"></div>
+<canvas id="fx"></canvas>
+<input type="file" id="file" accept="application/json" hidden>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/art.js"></script>
+<script src="js/plans.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/tracker.js"></script>
+<script src="js/online.js"></script>
+<script src="js/share.js"></script>
+<script src="js/ui-onboard.js"></script>
+<script src="js/ui-home.js"></script>
+<script src="js/ui-map.js"></script>
+<script src="js/ui-coach.js"></script>
+<script src="js/ui-run.js"></script>
+<script src="js/ui-race.js"></script>
+<script src="js/ui-rank.js"></script>
+<script src="js/ui-progress.js"></script>
+<script src="js/ui-pages.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
